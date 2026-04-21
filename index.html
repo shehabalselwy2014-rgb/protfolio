@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شهاب عبدالرحيم | Shehab Abdulrahim</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" data-i18n="name">شهاب عبدالرحيم</a>
+            <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" data-i18n="nav_about">نبذة عني</a></li>
+                <li><a href="#experience" data-i18n="nav_exp">الخبرات</a></li>
+                <li><a href="#skills" data-i18n="nav_skills">المهارات</a></li>
+                <li><a href="#courses" data-i18n="nav_courses">الدورات</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">التواصل</a></li>
+                <li><button class="lang-btn" id="langBtn">English</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-img">
+                <img src="profile.jpg" alt="Profile Photo">
+            </div>
+            <h1 data-i18n="full_name">شهاب عبدالرحيم عثمان سيف</h1>
+            <p class="hero-title" data-i18n="hero_title">رئيس قسم التسويق والمبيعات | بنك السلام كابيتال</p>
+            <p class="hero-desc" data-i18n="hero_desc">محترف مصرفي بخبرة تزيد عن 7 سنوات في إدارة الفروع والعمليات المصرفية</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-primary" data-i18n="btn_contact">تواصل معي</a>
+                <a href="#experience" class="btn btn-outline" data-i18n="btn_exp">خبراتي</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about_title">نبذة عني</h2>
+            <div class="about-box reveal">
+                <p data-i18n="about_text">محترف مصرفي بخبرة تزيد عن 6 سنوات في إدارة الفروع والخدمات التشغيلية، مع سجل حافل بالإنجازات في تحقيق أهداف الكفاءة التشغيلية ورضا العملاء. خلفية قوية في الامتثال ومكافحة غسل الأموال وإدارة المخاطر. أسعى للاستفادة من خبرتي ومهاراتي القيادية للمساهمة في تحقيق أهداف البنك.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="exp_title">الخبرات المهنية</h2>
+            <div class="timeline">
+                
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date" data-i18n="exp1_date">فبراير 2026 - حتى الآن</span>
+                        <h3 data-i18n="exp1_role">رئيس قسم التسويق والمبيعات</h3>
+                        <h4 data-i18n="exp1_company">بنك السلام كابيتال</h4>
+                        <p data-i18n="exp1_desc">إدارة استراتيجيات التسويق والمبيعات، تطوير خطط التسويق الرقمي، وقيادة فرق المبيعات لتحقيق الأهداف الاستراتيجية للبنك.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023/3 - 2025/5</span>
+                        <h3 data-i18n="exp2_role">مدير قاعة مصرفية</h3>
+                        <h4 data-i18n="exp2_company">بنك الكريمي للتمويل الأصغر الإسلامي</h4>
+                        <p data-i18n="exp2_desc">نفذت الخطط التشغيلية اليومية، ضمنت الالتزام بسياسات مكافحة غسل الأموال، أدارت المخاطر، تابعت المصروفات، طورت سجلات الأداء.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022/10 - 2023/3</span>
+                        <h3 data-i18n="exp3_role">مطور محفظة أم فلوس</h3>
+                        <h4 data-i18n="exp3_company">بنك الكريمي للتمويل الأصغر الإسلامي</h4>
+                        <p data-i18n="exp3_desc">طورت أداء فروع المنطقة، أدارت عمليات تقييم الائتمان، نسقت التواصل والجهود بين الوكلاء، حللت نقاط الخمول.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022/6 - 2022/9</span>
+                        <h3 data-i18n="exp4_role">مسؤول خدمات منطقة</h3>
+                        <h4 data-i18n="exp4_company">بنك الكريمي للتمويل الأصغر الإسلامي</h4>
+                        <p data-i18n="exp4_desc">حللت تقارير الأداء، قيّمت مؤشرات الإنجاز، نظمت الجداول، دعمت الفروع، تابعت حضور مدراء الفروع.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022/3 - 2022/4</span>
+                        <h3 data-i18n="exp5_role">مشرف صرف الحوالات النقدية الطارئة (يونيسيف)</h3>
+                        <h4 data-i18n="exp5_company">بنك الكريمي للتمويل الأصغر الإسلامي</h4>
+                        <p data-i18n="exp5_desc">أدرت فريقاً مكوناً من ٥ مراقبين، راقبت عمليات الصرف، حللت المشكلات الميدانية، أعددت التقارير الدورية.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2019/6 - 2021/8</span>
+                        <h3 data-i18n="exp6_role">مدير فرع</h3>
+                        <h4 data-i18n="exp6_company">بنك الكريمي للتمويل الأصغر الإسلامي</h4>
+                        <p data-i18n="exp6_desc">أسست وأطلقت فرعاً جديداً بنجاح، نفذت معايير الامتثال والرقابة التشغيلية، عززت كفاءة الخدمة، قدمت التقارير الإدارية والمالية.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2018/7 - 2019/5</span>
+                        <h3 data-i18n="exp7_role">خدمة عملاء</h3>
+                        <h4 data-i18n="exp7_company">بنك الكريمي للتمويل الأصغر الإسلامي</h4>
+                        <p data-i18n="exp7_desc">قدمت خدمات مصرفية عالية الجودة، ساهمت في تحقيق رضا العملاء، انضممت لبرنامج التطوير الوظيفي الداخلي.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills_title">المهارات</h2>
+            <div class="skills-grid">
+                <div class="skill-card reveal"><i class="fas fa-users"></i><span data-i18n="sk1">إدارة وقيادة فرق العمل</span></div>
+                <div class="skill-card reveal"><i class="fas fa-chart-line"></i><span data-i18n="sk2">التخطيط الاستراتيجي</span></div>
+                <div class="skill-card reveal"><i class="fas fa-shield-alt"></i><span data-i18n="sk3">الامتثال وإدارة المخاطر</span></div>
+                <div class="skill-card reveal"><i class="fas fa-hand-holding-dollar"></i><span data-i18n="sk4">مكافحة غسل الأموال</span></div>
+                <div class="skill-card reveal"><i class="fas fa-comments"></i><span data-i18n="sk5">مهارات تواصل ممتازة</span></div>
+                <div class="skill-card reveal"><i class="fas fa-lightbulb"></i><span data-i18n="sk6">حل المشكلات واتخاذ القرارات</span></div>
+                <div class="skill-card reveal"><i class="fas fa-clock"></i><span data-i18n="sk7">إدارة الوقت بفعالية</span></div>
+                <div class="skill-card reveal"><i class="fas fa-laptop-code"></i><span data-i18n="sk8">Microsoft Office</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="courses_title">الدورات التدريبية</h2>
+            <div class="courses-grid">
+                <div class="course-card reveal"><i class="fas fa-certificate"></i><span data-i18n="c1">مهارات إدارة الأداء</span></div>
+                <div class="course-card reveal"><i class="fas fa-certificate"></i><span data-i18n="c2">مكافحة غسل الأموال وتمويل الإرهاب</span></div>
+                <div class="course-card reveal"><i class="fas fa-certificate"></i><span data-i18n="c3">الدور الرقابي والإشرافي لخط الدفاع الأول</span></div>
+                <div class="course-card reveal"><i class="fas fa-certificate"></i><span data-i18n="c4">تطوير المهارات الفنية في الخدمات المصرفية</span></div>
+                <div class="course-card reveal"><i class="fas fa-certificate"></i><span data-i18n="c5">خدمة العملاء والبنوك</span></div>
+                <div class="course-card reveal"><i class="fas fa-certificate"></i><span data-i18n="c6">إدارة الأعمال الحديثة</span></div>
+                <div class="course-card reveal"><i class="fas fa-certificate"></i><span data-i18n="c7">التسويق الإلكتروني</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact_title">التواصل</h2>
+            <div class="contact-grid">
+                <div class="contact-card reveal">
+                    <i class="fas fa-envelope"></i>
+                    <h3 data-i18n="email">البريد الإلكتروني</h3>
+                    <p>shehab.alselwy2014@gmail.com</p>
+                </div>
+                <div class="contact-card reveal">
+                    <i class="fas fa-phone"></i>
+                    <h3 data-i18n="phone">الهاتف</h3>
+                    <p>00967781742606</p>
+                </div>
+<div class="contact-card reveal">
+    <i class="fab fa-linkedin"></i>
+    <h3>LinkedIn</h3>
+    <p>
+        <a href="https://www.linkedin.com/in/shehab-alselwi" target="_blank">
+            linkedin.com/in/shehab-alselwi
+        </a>
+    </p>
+</div>
+
+<div class="contact-card reveal">
+    <i class="fab fa-facebook"></i>
+    <h3>Facebook</h3>
+    <p>
+        <a href="https://www.facebook.com/Alselwi.Shehab" target="_blank">
+            facebook.com/Alselwi.Shehab
+        </a>
+    </p>
+</div>
+
+<div class="contact-card reveal">
+    <i class="fab fa-whatsapp"></i>
+    <h3>WhatsApp</h3>
+    <p>
+        <a href="https://wa.me/967781742606" target="_blank">
+            +967 781 742 606
+        </a>
+    </p>
+</div>
+                <div class="contact-card reveal">
+                    <i class="fas fa-location-dot"></i>
+                    <h3 data-i18n="address">العنوان</h3>
+                    <p data-i18n="address_val">صنعاء - شارع 16 - تقاطع الرقاص</p>
+                </div>
+                <div class="contact-card reveal">
+                    <i class="fas fa-calendar"></i>
+                    <h3 data-i18n="dob">تاريخ الميلاد</h3>
+                    <p>1992/1/1</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="footer">جميع الحقوق محفوظة © 2026 شهاب عبدالرحيم</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
